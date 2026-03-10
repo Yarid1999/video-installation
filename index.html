@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Realtime Video Manipulator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.3/p5.min.js"></script>
+  </head>
+  <body>
+    <div id="app">
+      <div id="start-overlay">
+        <div class="panel">
+          <h1>Realtime Video Manipulator</h1>
+          <p>Consenti accesso a videocamera e microfono per attivare l'esperienza su qualsiasi dispositivo.</p>
+          <button id="startBtn" type="button">Avvia</button>
+          <small>Funziona in HTTPS o su rete locale fidata. Su mobile tocca “Avvia” per dare i permessi.</small>
+        </div>
+      </div>
+
+      <div id="canvas-container"></div>
+
+      <div id="hud">
+        <button id="sourceToggleBtn" type="button">Sorgente: Webcam</button>
+        <button id="loadFileBtn" type="button">Carica Video MP4</button>
+        <input id="fileInput" type="file" accept="video/mp4" />
+        <button id="micToggleBtn" type="button">Microfono: OFF</button>
+        <button id="fullscreenBtn" type="button">Fullscreen</button>
+      </div>
+
+      <div id="status">
+        <span id="statusText">Avvio...</span>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
